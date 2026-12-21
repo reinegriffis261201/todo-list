@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(135deg,#0f766e,#134e4a);min-height:100vh;display:flex;justify-content:center;padding:24px 16px;color:#0f172a}
+.card{background:#fff;border-radius:16px;max-width:720px;width:100%;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25);height:fit-content}
+h1{margin:0 0 4px;font-size:1.7rem}
+.sub{color:#475569;margin:0 0 18px}
+.add{display:flex;flex-wrap:wrap;gap:8px}
+.add input[type=text]{flex:1 1 220px}
+input,select{font:inherit;padding:9px 11px;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc}
+input:focus,select:focus{outline:2px solid #0f766e;border-color:transparent;background:#fff}
+button{border:1px solid #0f766e;background:#0f766e;color:#fff;border-radius:10px;padding:8px 16px;cursor:pointer;font:inherit}
+button:hover{background:#115e59}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 8px}
+.toolbar .filter,#sampleBtn,#clearDoneBtn,#copyBtn{background:#fff;color:#0f766e}
+.toolbar .filter.active{background:#0f766e;color:#fff}
+.toolbar input{flex:1 1 160px}
+.meta{color:#64748b;font-size:.88rem;margin:6px 0}
+.bar{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;margin:4px 0 14px}
+#progressBar{height:100%;width:0;background:#14b8a6;transition:width .25s}
+.tasks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tasks li{display:flex;align-items:center;gap:10px;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;background:#f8fafc}
+.tasks li.done .title{text-decoration:line-through;color:#94a3b8}
+.tasks input[type=checkbox]{width:18px;height:18px;accent-color:#0f766e;flex:none}
+.title{flex:1;word-break:break-word}
+.badge{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:99px;flex:none}
+.badge.high{background:#fee2e2;color:#b91c1c}
+.badge.normal{background:#fef9c3;color:#854d0e}
+.badge.low{background:#e0f2fe;color:#075985}
+.due{font-size:.8rem;color:#64748b;flex:none}
+.due.overdue{color:#b91c1c;font-weight:700}
+.del{background:#fff;color:#b91c1c;border-color:#fecaca;padding:4px 10px;flex:none}
+.del:hover{background:#fef2f2}
+.empty{color:#94a3b8;text-align:center;margin:18px 0}
+@media(max-width:560px){.card{padding:20px}.due{display:none}}

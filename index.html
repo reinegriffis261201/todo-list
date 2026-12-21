@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todo List</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="card">
+  <h1>✅ Todo List</h1>
+  <p class="sub">Add tasks with a priority and due date, tick them off, and filter what's left — saved only in your browser.</p>
+
+  <form id="addForm" class="add">
+    <input id="taskInput" type="text" maxlength="120" placeholder="What needs doing?" autocomplete="off">
+    <select id="prioritySelect" aria-label="Priority">
+      <option value="low">Low</option>
+      <option value="normal" selected>Normal</option>
+      <option value="high">High</option>
+    </select>
+    <input id="dueInput" type="date" aria-label="Due date">
+    <button id="addBtn" type="submit">Add</button>
+  </form>
+
+  <div class="toolbar">
+    <button id="filterAll" type="button" class="filter active">All</button>
+    <button id="filterActive" type="button" class="filter">Active</button>
+    <button id="filterDone" type="button" class="filter">Done</button>
+    <input id="searchInput" type="search" placeholder="Search tasks…" autocomplete="off">
+  </div>
+
+  <p id="statsText" class="meta"></p>
+  <div class="bar"><div id="progressBar"></div></div>
+  <ul id="taskList" class="tasks"></ul>
+  <p id="emptyText" class="empty"></p>
+
+  <div class="toolbar">
+    <button id="sampleBtn" type="button">Sample tasks</button>
+    <button id="clearDoneBtn" type="button">Clear done</button>
+    <button id="copyBtn" type="button">Copy summary</button>
+  </div>
+  <p id="copyText" class="meta"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
